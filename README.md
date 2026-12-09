@@ -16,6 +16,8 @@ Durante la validación identifiqué 1 141 de 6 709 evaluaciones con fecha anteri
 
 # Atlas Labs | Employee Attrition in Power BI 📊
 
+![Atlas Labs Power BI dashboard showing employee attrition by overtime, travel frequency, and tenure](atlas-labs-attrition.png)
+
 [View the dashboard (PDF)](Case%20Study%20HR%20Atlas%20Labs.pdf) · [Download the Power BI file](Case%20Study%20HR%20Atlas%20Labs.pbix)
 
 ## Business question
