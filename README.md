@@ -1,38 +1,19 @@
-# ATLAS LABS – HR Analytics Dashboard 📊
+# Atlas Labs | Employee Attrition in Power BI 📊
 
-Power BI case study presenting headcount, demographics, performance and attrition views for Atlas Labs’ workforce. All content below is pulled directly from the report pages shown in the screenshots you shared—no extra assumptions.
+[View the dashboard (PDF)](Case%20Study%20HR%20Atlas%20Labs.pdf) · [Download the Power BI file](Case%20Study%20HR%20Atlas%20Labs.pbix)
 
-## 🚀 Quick start
+## Business question
 
-1. Clone the repository
+Which employee groups should HR look at first when investigating retention?
 
-2. Open the report
-Launch Case Study HR Atlas Labs.pbix in Power BI Desktop – the data is already embedded, so it opens straight away.
+## Key finding
 
-## 📄 Report pages & highlights
+Of the 1,470 employees in the case-study dataset, 237 had left the company (16.1%). This is the overall share in the dataset, not an annual turnover rate. The report lets readers compare attrition by department, job role, tenure, overtime, and travel frequency. These comparisons show where to investigate, not why people left.
 
-### Overview	
-• KPI cards – 1470 Total Employees, 1233 Active, 237 Inactive, 16.1 % Attrition Rate 
-• Column chart Employee Hiring Trends (2012‑2022) split by attrition 
-• Bar Active Employees by Department & treemap Department → Job Role
+## What I built
 
-### Demographics	
+A four-page report covering workforce overview, demographics, performance, and attrition. Start with **Attrition** for the retention analysis, or open the PBIX in Power BI Desktop to explore the filters.
 
-• Youngest employee 18 yrs, oldest 51 yrs 
-• Donut Employees by Marital Status 
-• Combo Employees by Ethnicity & Average Salary • Stacked bar Employees by Age & Gender • Bar Employees by Age
+## Data source
 
-### Performance Tracker	
-
-• Employee slicer (example: Abra MacGray) 
-• Start 14 Mar 2021, Last Review 07 Jul 2022, Next Review 07 Jul 2023 
-• Six line charts tracking satisfaction & ratings (2014‑2022)
-
-### Attrition	
-
-• KPI card Attrition Rate 16.1 % 
-• Line Attrition Rate by Year 
-• Stacked column % Attrition by Department & Job Role 
-• Bar/line Attrition by Travel Frequency 
-• Bar Attrition by Overtime Requirement 
-• Histogram Attrition by Tenure
+[DataCamp's HR Analytics in Power BI case study](https://www.datacamp.com/courses/case-study-hr-analytics-in-power-bi), based on a fictional company.
