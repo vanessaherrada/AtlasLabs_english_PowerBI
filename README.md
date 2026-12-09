@@ -4,7 +4,7 @@ Ce tableau de bord Power BI analyse les effectifs, les évaluations de performan
 
 Lors de la validation, j’ai repéré 1 141 évaluations sur 6 709 dont la date précédait celle de l’embauche. Je les ai exclues de la page de suivi des performances sans modifier les données d’origine, car les dates correctes n’ont pas pu être vérifiées.
 
-[Consulter le tableau de bord (PDF, en anglais)](Case%20Study%20HR%20Atlas%20Labs.pdf)
+[Consulter le tableau de bord (PDF, en anglais)](HR_Atlas_Labs.pdf)
 
 ## Resumen en español
 
@@ -12,13 +12,13 @@ Este tablero de Power BI analiza la plantilla, las evaluaciones de desempeño y 
 
 Durante la validación identifiqué 1 141 de 6 709 evaluaciones con fecha anterior a la contratación. Las excluí de la página de seguimiento del desempeño sin modificar los datos originales, ya que no pude verificar cuáles eran las fechas correctas.
 
-[Ver el tablero (PDF, en inglés)](Case%20Study%20HR%20Atlas%20Labs.pdf)
+[Ver el tablero (PDF, en inglés)](HR_Atlas_Labs.pdf)
 
 # Atlas Labs | Employee Attrition in Power BI 📊
 
 ![Atlas Labs Power BI dashboard showing employee attrition by overtime, travel frequency, and tenure](atlas-labs-attrition.png)
 
-[View the dashboard (PDF)](Case%20Study%20HR%20Atlas%20Labs.pdf) · [Download the Power BI file](Case%20Study%20HR%20Atlas%20Labs.pbix)
+[View the dashboard (PDF)](HR_Atlas_Labs.pdf) · [Download the Power BI file](HR_Atlas_Labs.pbix)
 
 ## Business question
 
